@@ -1,0 +1,28 @@
+# dependencies
+/node_modules
+/.pnp
+.pnp.*
+
+# next.js
+/.next/
+/out/
+
+# production
+/build
+
+# local data and uploads
+/prisma/dev.db*
+/public/uploads/*
+!/public/uploads/.gitkeep
+
+# env
+.env
+.env*.local
+
+# logs and OS
+*.log
+.DS_Store
+
+# typescript
+*.tsbuildinfo
+next-env.d.ts

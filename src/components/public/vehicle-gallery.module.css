@@ -1,0 +1,13 @@
+.gallery { min-width: 0; }
+.main { position: relative; aspect-ratio: 1.28; overflow: hidden; background: #dedfd8; }
+.main > img { object-fit: cover; }
+.counter { position: absolute; top: 18px; right: 18px; padding: 8px 11px; background: rgba(21,23,21,.86); color: var(--white); font-size: 10px; font-weight: 700; letter-spacing: .12em; }
+.controls { position: absolute; right: 18px; bottom: 18px; display: flex; gap: 7px; }
+.controls button { display: grid; width: 46px; height: 46px; place-items: center; border: 0; border-radius: 50%; background: rgba(247,247,242,.94); transition: background-color .2s ease; }
+.controls button:hover { background: var(--accent); }
+.thumbs { display: grid; grid-template-columns: repeat(6, minmax(0,1fr)); gap: 9px; margin-top: 10px; }
+.thumbs button { position: relative; aspect-ratio: 1.3; overflow: hidden; border: 2px solid transparent; background: #dedfd8; opacity: .6; }
+.thumbs button:hover, .thumbs button.active { border-color: var(--ink); opacity: 1; }
+.thumbs img { object-fit: cover; }
+.empty { display: grid; min-height: 480px; place-content: center; justify-items: center; gap: 20px; background: #e4e6df; color: var(--muted); text-align: center; }
+@media (max-width: 580px) { .main { aspect-ratio: 1.12; } .controls button { width: 43px; height: 43px; } .thumbs { grid-template-columns: repeat(4, minmax(0,1fr)); } }

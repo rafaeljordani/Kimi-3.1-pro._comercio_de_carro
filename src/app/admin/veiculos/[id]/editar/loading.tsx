@@ -1,0 +1,1 @@
+export default function EditLoading() { return <div style={{ minHeight: "45vh", display: "grid", placeItems: "center" }}><span className="spinner" /><span className="sr-only">Carregando cadastro</span></div>; }

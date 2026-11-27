@@ -1,0 +1,5 @@
+.site { min-height: 100vh; display: flex; flex-direction: column; }
+.demo { padding: 8px 20px; background: var(--accent); color: var(--ink); font-size: 10px; font-weight: 800; letter-spacing: .12em; text-align: center; text-transform: uppercase; }
+.main { flex: 1; overflow: clip; }
+.main:focus { outline: none; }
+.headerFallback { min-height: 78px; border-bottom: 1px solid var(--line); background: rgba(247,247,242,.96); }

@@ -1,0 +1,1 @@
+export default function VehiclesLoading() { return <div style={{ minHeight: "45vh", display: "grid", placeItems: "center" }}><span className="spinner" /><span className="sr-only">Carregando veículos</span></div>; }

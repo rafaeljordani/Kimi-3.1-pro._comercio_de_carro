@@ -1,0 +1,5 @@
+.intro { padding: clamp(72px, 9vw, 132px) 0 clamp(64px, 8vw, 112px); background: var(--ink); color: var(--paper); }
+.eyebrow { display: block; margin-bottom: 28px; color: var(--accent); font-size: 11px; font-weight: 800; letter-spacing: .18em; text-transform: uppercase; }
+.intro h1 { max-width: 1050px; margin: 0; font-size: clamp(48px, 7.5vw, 108px); font-weight: 450; line-height: .94; text-wrap: balance; }
+.intro p { max-width: 650px; margin: 34px 0 0 auto; color: #bfc4bb; font-size: clamp(16px, 1.7vw, 20px); line-height: 1.7; }
+@media (max-width: 640px) { .intro p { margin-left: 0; } }

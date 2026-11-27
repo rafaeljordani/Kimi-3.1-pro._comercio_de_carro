@@ -1,0 +1,25 @@
+.card { min-width: 0; border-top: 1px solid var(--ink); }
+.imageLink { display: block; }
+.imageWrap { position: relative; aspect-ratio: 1.32; overflow: hidden; background: #e5e7e0; }
+.imageWrap > img { object-fit: cover; transition: transform .65s cubic-bezier(.2,.75,.25,1); }
+.imageLink:hover .imageWrap > img { transform: scale(1.035); }
+.category, .sold { position: absolute; top: 14px; left: 14px; padding: 7px 10px; background: rgba(247,247,242,.94); color: var(--ink); font-size: 9px; font-weight: 800; letter-spacing: .11em; text-transform: uppercase; }
+.sold { right: 14px; left: auto; background: var(--ink); color: var(--white); }
+.noImage { display: grid; height: 100%; place-content: center; justify-items: center; gap: 12px; color: var(--muted); font-size: 12px; }
+.content { padding: 23px 0 8px; }
+.titleRow { display: flex; align-items: flex-start; justify-content: space-between; gap: 16px; }
+.brand { margin-bottom: 7px; color: var(--muted); font-size: 10px; font-weight: 800; letter-spacing: .15em; text-transform: uppercase; }
+.titleRow h3 { margin: 0; font-size: clamp(24px, 2.2vw, 31px); font-weight: 550; line-height: 1.05; }
+.titleRow h3 a:hover { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 5px; }
+.titleRow h3 span { display: block; margin-top: 6px; color: var(--muted); font-family: var(--font-body); font-size: 12px; font-weight: 500; letter-spacing: 0; }
+.arrow { display: grid; width: 40px; height: 40px; flex: none; place-items: center; border: 1px solid var(--line); border-radius: 50%; transition: background-color .2s ease; }
+.arrow:hover { background: var(--accent); }
+.arrow svg { width: 18px; }
+.specs { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 12px 8px; margin-top: 25px; padding: 18px 0; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+.specs span { display: flex; align-items: center; gap: 7px; color: #5c625a; font-size: 11px; }
+.specs svg { flex: none; color: #7b8276; }
+.footer { padding-top: 20px; }
+.footer > div { display: flex; align-items: flex-end; justify-content: space-between; gap: 12px; }
+.footer strong { font-family: var(--font-display); font-size: clamp(21px, 2vw, 27px); font-weight: 650; letter-spacing: -.045em; }
+.footer span { display: flex; align-items: center; gap: 4px; color: var(--muted); font-size: 10px; text-align: right; }
+@media (max-width: 1100px) { .footer > div { align-items: flex-start; flex-direction: column; } .footer span { text-align: left; } }
